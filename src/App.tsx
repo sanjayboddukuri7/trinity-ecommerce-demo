@@ -1,6 +1,6 @@
 import { useEffect, type ComponentType } from "react";
-import { getModel } from "./models";
-import { useRoute, useSmoothScroll } from "./trinity/kit";
+import { MODELS, getModel } from "./models";
+import { landOnModel, useRoute, useSmoothScroll } from "./trinity/kit";
 import Home from "./Home";
 import Coffee from "./sites/Coffee";
 import Skincare from "./sites/Skincare";
@@ -8,6 +8,8 @@ import Sneakers from "./sites/Sneakers";
 import Handicrafts from "./sites/Handicrafts";
 
 const SITES: Record<string, ComponentType> = { coffee: Coffee, skincare: Skincare, sneakers: Sneakers, handicrafts: Handicrafts };
+
+landOnModel(MODELS.map((m) => m.slug));
 
 export default function App() {
   useSmoothScroll();
