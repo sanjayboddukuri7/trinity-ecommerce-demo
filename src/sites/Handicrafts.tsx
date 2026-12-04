@@ -3,7 +3,7 @@ import { AnimatePresence, motion, useScroll, useTransform } from "motion/react";
 import { BadgeCheck, Check, Gift, HandHeart, MapPin, Plus, Search, Store, X } from "lucide-react";
 import { PH, PRODUCTS, inr, type Photo } from "../models";
 import { CountUp, Reveal, SplitWords, reducedMotion, scrollToId } from "../trinity/kit";
-import { Chips, Eyebrow, Img, Shell, WishButton, cats } from "../site";
+import { Chips, Eyebrow, Img, Shell, WishButton, cats, Voices } from "../site";
 import { Stars, useCart, useStored } from "../store";
 
 const LIST = PRODUCTS.handicrafts;
@@ -27,6 +27,7 @@ export default function Handicrafts() {
       <Crafts go={go} />
       <Shop cat={cat} setCat={setCat} q={q} setQ={setQ} />
       <Artisans />
+      <Voices eyebrow="Buyers say" title="You can feel the hands that made it." items={[{"text": "The Kondapalli toys came with a note from the artisan. My kids loved knowing who made them.", "name": "Kavitha S.", "role": "Gift buyer · sample review"}, {"text": "Beautiful Kalamkari, packed with so much care. Nothing broke on the way to Pune.", "name": "Nandini P.", "role": "Home decor · sample review"}, {"text": "I love that most of the price goes to the maker. Every purchase feels good.", "name": "Harish M.", "role": "Repeat customer · sample review"}]} />
       <Numbers />
       <Sell />
     </Shell>

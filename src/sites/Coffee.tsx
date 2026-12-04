@@ -3,7 +3,7 @@ import { AnimatePresence, motion, useScroll, useTransform } from "motion/react";
 import { Coffee as CoffeeIcon, Flame, Leaf, Plus, Repeat, Sparkles, Truck, X } from "lucide-react";
 import { PH, PRODUCTS, inr, type Product } from "../models";
 import { Parallax, Reveal, SplitWords, reducedMotion, scrollToId, useHorizontal } from "../trinity/kit";
-import { Chips, Eyebrow, Img, Shell, WishButton, cats } from "../site";
+import { Chips, Eyebrow, Img, Shell, WishButton, cats, Voices } from "../site";
 import { Stars, useCart, type Line } from "../store";
 
 const LIST = PRODUCTS.coffee;
@@ -37,6 +37,7 @@ export default function Coffee() {
       <Subscribe />
       <Brew />
       <Origin />
+      <Voices eyebrow="Coffee people say" title="The freshest bag in my kitchen." items={[{"text": "Roasted on Monday, at my door on Wednesday. You can taste the difference.", "name": "Deepak R.", "role": "Subscriber, 8 months · sample review"}, {"text": "The finder matched me to the Chikmagalur medium roast. Now I order it every month.", "name": "Shreya K.", "role": "Pour-over fan · sample review"}, {"text": "Grind size, brew guide, tasting notes: they make good coffee easy.", "name": "Vikram J.", "role": "French press · sample review"}]} />
       <ProductSheet p={sheet} onClose={() => setSheet(null)} />
     </Shell>
   );

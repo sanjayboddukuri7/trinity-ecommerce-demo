@@ -3,7 +3,7 @@ import { AnimatePresence, motion, useScroll, useTransform } from "motion/react";
 import { ArrowUpRight, Bell, Check, Footprints, Ruler, X, Zap } from "lucide-react";
 import { PH, PRODUCTS, inr, type Product } from "../models";
 import { Reveal, reducedMotion, scrollToId, useHorizontal } from "../trinity/kit";
-import { Chips, Eyebrow, Img, Shell, WishButton, cats } from "../site";
+import { Chips, Eyebrow, Img, Shell, WishButton, cats, Voices } from "../site";
 import { Stars, useCart, useStored } from "../store";
 
 const LIST = PRODUCTS.sneakers;
@@ -26,6 +26,7 @@ export default function Sneakers() {
       <Shop onPick={setSheet} />
       <SizeFinder mySize={mySize} setMySize={setMySize} />
       <Look />
+      <Voices eyebrow="Sneakerheads say" title="Fits right, ships fast, every drop." items={[{"text": "The size finder got it right on the first try. No returns, no stress.", "name": "Aditya V.", "role": "Drop buyer · sample review"}, {"text": "Got the limited drop before it sold out. Checkout took under a minute.", "name": "Zoya K.", "role": "Collector · sample review"}, {"text": "Authentic, boxed perfectly, and in Hyderabad in two days.", "name": "Rajesh T.", "role": "First order · sample review"}]} />
       <ProductSheet p={sheet} onClose={() => setSheet(null)} mySize={mySize} />
     </Shell>
   );
